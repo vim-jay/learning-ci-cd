@@ -16,7 +16,11 @@ on:
 
 permissions: 
   contents: read
-  dependency-graph: write
+  id-token: write
+  attestations: write
+  pull-requests: write
+  actions: read
+  security-events: write
 
 jobs:
   build:
